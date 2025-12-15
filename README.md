@@ -1,19 +1,20 @@
-# 👋 Zdravo, ja sam Radovan Rasić
+# 👋 Zdravo, ja sam Radovan Rasic
 
 💻 IT Administrator  
 🛡️ Cyber Security (Blue Team – u razvoju)  
-☁️ DevOps & Automation (učenje)
+🐧 Linux / ☁️ DevOps entuzijasta  
 
 ---
 
 ## 🧠 O meni
-IT administrator sa skoro 4 godine iskustva u radu sa Windows i Linux okruženjima.  
-Fokusiran na automatizaciju, bezbednost sistema i stabilnu IT infrastrukturu.
+IT administrator sa skoro 4 godine praktičnog iskustva u radu sa
+Windows i Linux sistemima. Fokusiran sam na stabilnu infrastrukturu,
+automatizaciju administracije i unapređenje bezbednosti sistema.
 
-Trenutno se usavršavam u oblasti:
-- cyber security
+Radim na razvoju znanja u oblasti:
+- sajber bezbednosti
 - mrežne administracije
-- DevOps automatizacije
+- DevOps i automatizacije
 
 ---
 
@@ -41,22 +42,29 @@ Trenutno se usavršavam u oblasti:
 
 ---
 
-## 📂 Repozitorijumi (projekti)
-- 🔐 **powershell-it-admin** – AD, GPO i security skripte  
-- 🐧 **linux-admin-scripts** – server setup, monitoring, backup  
-- 🌐 **networking-labs** – VLAN, firewall i mrežne šeme  
-- 🛡️ **security-labs** – log analiza, brute-force detekcija  
+## 📂 Projekti (u razvoju)
+- 🔐 **powershell-it-admin**  
+  Automatizacija AD-a, GPO i bezbednosne provere  
+
+- 🐧 **linux-admin-scripts**  
+  Linux server setup, monitoring i backup  
+
+- 🌐 **networking-labs**  
+  VLAN, firewall i mrežni scenariji  
+
+- 🛡️ **security-labs**  
+  Log analiza, brute-force detekcija i security testovi  
 
 ---
 
 ## 🎯 Ciljevi
 - CompTIA Security+
 - CCNA
-- Blue Team / SOC
+- Blue Team / SOC pozicije
 - DevSecOps
 
 ---
 
-📫 Kontakt:  
-📧 email@example.com  
-📍 Beograd, Srbija
+📫 Kontakt  
+📍 Beograd, Srbija  
+📧 email@example.com
